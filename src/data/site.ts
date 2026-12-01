@@ -4,6 +4,7 @@ import fantaImg from '@/assets/images/projects/fanta.jpg';
 import comprovedImg from '@/assets/images/projects/comproved.jpg';
 import karolineImg from '@/assets/images/projects/karoline-herminio.jpg';
 import petDevImg from '@/assets/images/projects/pet-dev.jpg';
+import cajuinaImg from '@/assets/images/projects/cajuina-sao-geraldo.jpg';
 
 /** Conteúdo do site: textos, projetos e contatos. */
 
@@ -66,6 +67,12 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    name: 'Cajuína São Geraldo',
+    kind: 'site',
+    href: 'https://cajuina-sao-geraldo.vercel.app/',
+    image: cajuinaImg,
+  },
   {
     name: 'Karoline Herminio Fisioterapia',
     kind: 'site',
