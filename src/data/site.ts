@@ -70,7 +70,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     name: 'KFC',
-    kind: 'lp',
+    kind: 'site',
     href: 'https://kfc-green.vercel.app/',
     image: kfcImg,
   },
@@ -88,7 +88,7 @@ export const projects: Project[] = [
   },
   {
     name: 'Fanta',
-    kind: 'lp',
+    kind: 'site',
     href: 'https://site-fanta-blond.vercel.app/',
     image: fantaImg,
   },
