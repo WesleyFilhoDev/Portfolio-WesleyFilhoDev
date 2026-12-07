@@ -5,6 +5,7 @@ import comprovedImg from '@/assets/images/projects/comproved.jpg';
 import karolineImg from '@/assets/images/projects/karoline-herminio.jpg';
 import petDevImg from '@/assets/images/projects/pet-dev.jpg';
 import cajuinaImg from '@/assets/images/projects/cajuina-sao-geraldo.jpg';
+import kfcImg from '@/assets/images/projects/kfc.jpg';
 
 /** Conteúdo do site: textos, projetos e contatos. */
 
@@ -67,6 +68,12 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    name: 'KFC',
+    kind: 'lp',
+    href: 'https://kfc-green.vercel.app/',
+    image: kfcImg,
+  },
   {
     name: 'Cajuína São Geraldo',
     kind: 'site',
